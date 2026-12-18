@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://kagazsaathi-429969808510.asia-south1.run.app/">
-    <strong>🚀 Live Demo</strong>
+    <strong>Live Demo</strong>
   </a>
   ·
   <a href="https://github.com/kumarakshu">
@@ -16,7 +16,7 @@
 
 ---
 
-## 🌟 Overview
+## Overview
 
 Important documents often contain complicated language, unfamiliar terminology, financial information, deadlines and instructions that are difficult for ordinary people to understand.
 
@@ -39,7 +39,7 @@ The goal is simple:
 
 **Make important paperwork understandable, accessible and actionable for everyone.**
 
-## 🎯 The Problem
+## The Problem
 
 Millions of people interact with official paperwork every day, but understanding these documents is not always easy.
 
@@ -54,7 +54,7 @@ Common challenges include:
 
 Language should never become a barrier to understanding important information.
 
-## 💡 Our Solution
+## Our Solution
 
 KagazSaathi transforms document understanding into a simple three-step experience.
 
@@ -66,7 +66,7 @@ KagazSaathi transforms document understanding into a simple three-step experienc
 
 Instead of simply extracting text, KagazSaathi attempts to understand the context and turn it into practical guidance.
 
-## ✨ Key Features
+## Key Features
 
 ### 1. Multimodal AI Document Understanding
 
@@ -177,7 +177,7 @@ This describes the application's processing architecture; it does not mean that 
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Layer                | Technologies                                 |
 | -------------------- | -------------------------------------------- |
@@ -194,7 +194,7 @@ This describes the application's processing architecture; it does not mean that 
 | Build & Deployment   | Docker, Cloud Build                          |
 | Authentication       | Google Cloud Application Default Credentials |
 
-## 🏗️ System Architecture
+## System Architecture
 
 ```mermaid
 flowchart TD
@@ -226,7 +226,7 @@ flowchart TD
 7. Frontend presents the results through interactive components.
 8. Users can generate replies or ask follow-up questions using the structured analysis.
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 KagazSaathi/
@@ -282,7 +282,7 @@ KagazSaathi/
 
 _Note: This structure represents the major application modules. Exact paths may differ slightly depending on the final workspace organization._
 
-## ⚙️ Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -373,7 +373,7 @@ The Vite development server proxies API requests to the backend.
 
 Check the scripts in `package.json` for the exact configured ports.
 
-## 🔌 API Endpoints
+## API Endpoints
 
 | Method | Endpoint                 | Description                              |
 | ------ | ------------------------ | ---------------------------------------- |
@@ -411,7 +411,7 @@ Answers follow-up questions using the previously generated structured analysis.
 
 Refer to the backend request and response schemas for exact payload formats.
 
-## 🔐 Security & Reliability
+## Security & Reliability
 
 Security and responsible processing are important parts of KagazSaathi.
 
@@ -436,7 +436,7 @@ Implemented safeguards include:
 - AI-generated authenticity assessments are indicators, not definitive verification.
 - Production deployments require appropriate IAM permissions, resource limits, budget monitoring and abuse protection.
 
-## ☁️ Cloud Run Deployment
+## Cloud Run Deployment
 
 KagazSaathi uses a single-container deployment architecture with Docker and Google Cloud Run.
 
@@ -465,7 +465,7 @@ https://kagazsaathi-429969808510.asia-south1.run.app/
 
 Note: The current live demo uses a temporary hackathon Google Cloud project and may become unavailable when that project is removed.
 
-## 🧪 Testing & Quality Assurance
+## Testing & Quality Assurance
 
 The application has undergone the following reported verification:
 
@@ -489,7 +489,7 @@ The application has undergone the following reported verification:
 
 Tests were performed against the configured hackathon Vertex AI project and should be rerun when deploying to another environment.
 
-## 🌍 Vision & Future Scope
+## Vision & Future Scope
 
 KagazSaathi aims to make document understanding accessible to people regardless of their language or technical background.
 
@@ -506,23 +506,23 @@ Potential future enhancements include:
 
 The long-term vision is to become a trusted AI companion for understanding everyday paperwork in India.
 
-## 🏆 Built For
+## Built For
 
 **Google DeepMind & Google Cloud — Gemini 4 Sprints**
 
 A hackathon project exploring how multimodal generative AI can solve practical, everyday problems through accessible and responsible technology.
 
-## 👨‍💻 Author
+## Author
 
 **Akash Kumar**
 
-Computer Science & Data Analytics | IIT Patna
+Computer Science | IIT Patna
 
 - GitHub: https://github.com/kumarakshu
 - Project: KagazSaathi
 - Live Demo: https://kagazsaathi-429969808510.asia-south1.run.app/
 
-## 📜 Disclaimer
+## Disclaimer
 
 KagazSaathi is an AI-powered informational assistant.
 
