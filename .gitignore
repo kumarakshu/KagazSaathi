@@ -1,0 +1,29 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node & TypeScript build cache
+node_modules/
+.next/
+dist/
+build/
+*.tsbuildinfo
+*.log
+
+# IDE / OS
+.DS_Store
+Thumbs.db
