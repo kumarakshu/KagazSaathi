@@ -45,7 +45,7 @@ export function AnalysisDashboard({
 
   return (
     <div className="animate-fade-up space-y-6">
-      <div className="rounded-2xl border border-slate-800 bg-slate-900 p-6 text-white shadow-sm">
+      <div className="rounded-2xl border border-slate-800 bg-slate-900 p-6 text-white shadow-sm dark:border-slate-800 dark:bg-[#0E1525]">
         <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
           <div className="space-y-2">
             <div className="flex flex-wrap items-center gap-2 text-xs font-medium text-slate-300">
@@ -82,7 +82,7 @@ export function AnalysisDashboard({
           <button
             type="button"
             onClick={onReset}
-            className="inline-flex shrink-0 items-center gap-1.5 self-start rounded-xl bg-blue-600 px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-blue-500 md:self-center"
+            className="inline-flex shrink-0 items-center gap-1.5 self-start rounded-xl bg-blue-600 px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-blue-500 active:scale-[0.98] md:self-center"
           >
             <ArrowLeft className="h-4 w-4" />
             Analyze Another Document

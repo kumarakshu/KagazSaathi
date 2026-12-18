@@ -23,7 +23,7 @@ export function ToastContainer({ toasts, onDismiss }: ToastContainerProps) {
       {toasts.map((toast) => (
         <div
           key={toast.id}
-          className="animate-fade-up pointer-events-auto flex items-center gap-2.5 rounded-xl border border-slate-200 bg-slate-900 px-4 py-3 text-xs font-medium text-white shadow-lg"
+          className="animate-fade-up pointer-events-auto flex items-center gap-2.5 rounded-xl border border-slate-700/60 bg-slate-900 px-4 py-3 text-xs font-medium text-white shadow-xl dark:border-slate-700 dark:bg-[#11192D]"
         >
           {toast.variant === 'info' ? (
             <Info className="h-4 w-4 shrink-0 text-blue-400" />

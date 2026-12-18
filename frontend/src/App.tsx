@@ -5,10 +5,12 @@ import { LandingPage } from './components/LandingPage';
 import { Navbar } from './components/Navbar';
 import { ToastContainer, type ToastItem } from './components/Toast';
 import { UploadDropzone } from './components/UploadDropzone';
+import { useTheme } from './hooks/useTheme';
 import { analyzeDocument } from './services/api';
 import type { AnalyzeResponse } from './types/document';
 
 export function App() {
+  const { theme, toggleTheme } = useTheme();
   const [view, setView] = useState<'landing' | 'workspace'>('landing');
   const [isAnalyzing, setIsAnalyzing] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -18,13 +20,16 @@ export function App() {
   } | null>(null);
   const [toasts, setToasts] = useState<ToastItem[]>([]);
 
-  const notify = useCallback((message: string, variant: 'success' | 'info' = 'success') => {
-    const id = Date.now() + Math.floor(Math.random() * 1000);
-    setToasts((prev) => [...prev, { id, message, variant }]);
-    setTimeout(() => {
-      setToasts((prev) => prev.filter((item) => item.id !== id));
-    }, 3000);
-  }, []);
+  const notify = useCallback(
+    (message: string, variant: 'success' | 'info' = 'success') => {
+      const id = Date.now() + Math.floor(Math.random() * 1000);
+      setToasts((prev) => [...prev, { id, message, variant }]);
+      setTimeout(() => {
+        setToasts((prev) => prev.filter((item) => item.id !== id));
+      }, 3000);
+    },
+    []
+  );
 
   const dismissToast = useCallback((id: number) => {
     setToasts((prev) => prev.filter((item) => item.id !== id));
@@ -66,10 +71,12 @@ export function App() {
   };
 
   return (
-    <div className="flex min-h-screen flex-col bg-slate-50 text-slate-900">
+    <div className="flex min-h-screen flex-col bg-slate-50 text-slate-900 transition-colors duration-200 dark:bg-[#070B14] dark:text-slate-100">
       <Navbar
         view={view}
         hasAnalysis={Boolean(result)}
+        theme={theme}
+        onToggleTheme={toggleTheme}
         onGoHome={handleGoHome}
         onStartWorkspace={handleStartWorkspace}
         onResetAnalysis={handleResetAnalysis}
